@@ -1,1 +1,0 @@
-This wiki contains information that may help you run realtime-polio.
