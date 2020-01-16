@@ -1,5 +1,3 @@
-# Cryptic numpy error
-
 ## Description
 The conda environment is quite elaborate and Miniconda tries its best to solve everything. An unresolved issue some MacOS users experience is that the ``numpy`` install isn't functional. ``numpy`` is required for both ``postbox`` and ``medaka``. 
 
